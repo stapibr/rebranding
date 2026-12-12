@@ -1,0 +1,48 @@
+{
+  "config": {
+    "default": true,
+    "MD003": {
+      "style": "atx",
+    },
+    "MD004": {
+      "style": "dash",
+    },
+    "MD013": false,
+    "MD029": {
+      "style": "ordered",
+    },
+    "MD035": {
+      "style": "---",
+    },
+    "MD046": {
+      "style": "fenced",
+    },
+    "MD048": {
+      "style": "backtick",
+    },
+    "MD049": {
+      "style": "asterisk",
+    },
+    "MD050": {
+      "style": "asterisk",
+    },
+    "MD055": {
+      "style": "leading_and_trailing",
+    },
+    "MD060": {
+      "style": "compact",
+      "aligned_delimiter": true,
+    },
+  },
+  "globs": [
+    "**/*.md"
+  ],
+  "ignores": [
+    "**/node_modules/**",
+    "**/.venv/**",
+    "**/venv/**",
+    "src/static/admin/**",
+    "staticfiles/**",
+    "**/.pytest_cache/**",
+  ],
+}
