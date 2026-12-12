@@ -56,8 +56,16 @@ A percepção de refinamento das páginas de leitura é interpretada a partir de
 
 ## Limitações gerais
 
-Não houve pesquisa com usuários, medição de uso, avaliação em produção, teste com tecnologia assistiva ou dispositivo físico. A análise não mede a capacidade real de adesão de pessoas ou agentes. A cobertura por código identifica possibilidades e riscos, mas não certifica responsividade, contraste de todos os estados ou funcionamento de interações.
+Esta investigação não conduziu novas sessões com usuários, medição de uso, avaliação em produção ou testes com tecnologia assistiva ou dispositivo físico. Isso não significa ausência de testes no histórico do STAPI: registros existentes foram recuperados na consulta complementar descrita abaixo. A análise não mede a capacidade real de adesão de pessoas ou agentes. A cobertura por código identifica possibilidades e riscos, mas não certifica responsividade, contraste de todos os estados ou funcionamento de interações.
 
-Os materiais legais ainda descrevem uma demonstração acadêmica. Isso é fato sobre a interface atual e difere da visão futura de produto real relatada no briefing. Esta investigação não valida a adequação jurídica desses textos nem os atualiza.
+Os materiais legais descrevem uma demonstração acadêmica. O responsável esclareceu posteriormente que essa comunicação é deliberada por preocupações com LGPD, e que o foco presente é visual. A possibilidade de produto futuro não torna os avisos um defeito ou um compromisso imediato de operação. Esta investigação não valida o efeito jurídico desses textos nem os atualiza.
+
+## Consulta complementar e correção de cobertura
+
+Após o encaminhamento de relatos pelo responsável, o supervisor leu o documento de testes já ligado no README e consultou issues por buscas dirigidas no GitHub. Foram lidos o corpo e os comentários das issues 320, 343, 369, 382 e 467. Nenhuma issue foi alterada e não houve nova delegação ou execução de testes.
+
+A leitura inicial omitiu esse acervo. O [levantamento complementar](user-testing-evidence.md) separa registros encontrados, resultados relatados, limites metodológicos e inferências futuras. Não soma sessões sem identificação inequívoca, não usa fechamento de issue como prova de correção e não confunde testes do aplicativo com avaliação de adoção dos guias.
+
+O [complemento de contexto](context-update.md) mantém os relatos atribuídos a Lucas separados das interpretações do Muse. Não houve auditoria jurídica ou escolha de política de idade, nem confirmação definitiva de equipe e responsabilidades futuras.
 
 As revisões e a natureza incompleta do histórico v0 constam em [fontes](sources.md). A [síntese](synthesis.md) mantém as decisões futuras abertas e o [registro de questões](open-questions.md) separa lacunas de decisões ainda não tomadas.

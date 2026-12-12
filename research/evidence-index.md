@@ -168,6 +168,22 @@ Inter e Liberation Sans já fazem parte do v0; ação e hierarquia de demonstra�
 
 Mensagens variam por período e perfil. Isso demonstra tentativa atual de expressividade; adequação à voz futura permanece em aberto. Ver a [síntese, seção 9](synthesis.md#9-o-que-merece-investigação-para-preservação) e Q03 em [questões](open-questions.md).
 
+## Testes históricos e contexto complementar
+
+### UT01. Documento de testes já disponível na revisão inicial
+
+[`stapi@e45efd6e: doc/testes-usuario/testes-usuario.md:1-66`](https://github.com/PI-InfoWeb-CNAT/2026-STAPI/blob/e45efd6ec3eb29afd8042c0f86532aa55c969773/doc/testes-usuario/testes-usuario.md#L1-L66) e [`README.md:54-62`](https://github.com/PI-InfoWeb-CNAT/2026-STAPI/blob/e45efd6ec3eb29afd8042c0f86532aa55c969773/README.md#L54-L62).
+
+O arquivo registra duas sessões, questionários e recomendações. Ele ficou fora da amostragem inicial. Seus resultados são relatos documentados, não novas sessões conduzidas pela investigação. Ver [UT01 e UT05](user-testing-evidence.md).
+
+### UT02–UT04. Relatos e encaminhamentos nas issues
+
+O [comentário da issue 320](https://github.com/PI-InfoWeb-CNAT/2026-STAPI/issues/320#issuecomment-6691236906) descreve conclusão de tarefas e dificuldade de inscrição. O [comentário da issue 343](https://github.com/PI-InfoWeb-CNAT/2026-STAPI/issues/343#issuecomment-6798865550) descreve cadastro interrompido por erro 500 e intervenção do moderador. As issues 369 e 382 encaminham achados; a 467 não tinha descrição ou comentários na consulta. A [análise UT](user-testing-evidence.md) distingue esses papéis e os limites, sem inferir correção a partir de fechamento.
+
+### CR01–CR05. Esclarecimentos do responsável
+
+O [complemento de contexto](context-update.md) registra avisos acadêmicos deliberados, revisão futura provável de privacidade e menores, equipe provável de duas pessoas, foco visual atual e produto real como possibilidade. Sua fonte é a mensagem encaminhada por Lucas, que distingue relatos dele de interpretações do Muse. O [template de termos](https://github.com/PI-InfoWeb-CNAT/2026-STAPI/blob/e45efd6ec3eb29afd8042c0f86532aa55c969773/src/templates/legal/termos.html#L9-L27) comprova o texto atual; não comprova sozinho sua motivação ou efeito jurídico.
+
 ## Afirmações cuja fonte é o relato
 
 Origem anterior ao pitch, experiência de deslocamento, problemas de grupos de mensagens, iniciativa pessoal e adesão limitada dos guias, preferência por interfaces e restrições futuras vêm do briefing do responsável. Não há arquivo de código que comprove esses relatos. A pesquisa não publica a transcrição do briefing nem dados pessoais de passageiros; incorpora somente o contexto necessário em [fontes](sources.md) e [síntese](synthesis.md).

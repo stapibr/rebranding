@@ -8,11 +8,11 @@ Este registro separa decisões futuras de lacunas de evidência. Nenhum item det
 
 ### Q01. Produto pretendido e situação atual
 
-O briefing aponta um produto real futuro, enquanto as páginas legais ainda descrevem demonstração acadêmica. Que descrição de estágio deve acompanhar a comunicação externa? A definição depende dos responsáveis pelo produto e de sua situação operacional; não pode ser extraída apenas dos templates. Ver PA e IR-03–IR-04.
+Respondida em parte pelo [relato complementar CR01–CR04](context-update.md): a comunicação atual de demonstração acadêmica é deliberada por preocupação com LGPD, e o foco presente é o rebranding visual. Produto real é uma possibilidade futura. Permanecem abertas as condições e a autorização para uma eventual mudança de estágio comunicado. Não se presume um cronograma nem que a retirada dos avisos esteja condicionada formalmente a uma única revisão.
 
 ### Q02. Públicos e situações prioritárias
 
-Quais tarefas e situações terão maior peso na próxima exploração: passageiro consultando paradas e viagem, motorista em operação ou administração analisando documentos? Há combinações de papéis no código, mas não há pesquisa de frequência, contexto ou dificuldade. A resposta exige contato com os públicos e dados sintéticos representativos para futuras avaliações. Ver PA02–PA03.
+Quais tarefas e situações terão maior peso na próxima exploração: passageiro consultando paradas e viagem, motorista em operação ou administração analisando documentos? Há combinações de papéis no código e [registros históricos de dificuldade em tarefas do passageiro](user-testing-evidence.md), mas o material localizado não representa frequência de uso ou cobertura dos três papéis. A resposta pode aproveitar esse acervo e esclarecer versões, públicos e necessidades ainda sem avaliação. Ver PA02–PA03.
 
 ### Q03. Acolhimento, expressividade e voz
 
@@ -42,7 +42,7 @@ Qual comportamento mínimo deve permanecer quando JavaScript falha, um arquivo n
 
 ### Q09. Acessibilidade e uso móvel
 
-Quais fluxos precisam primeiro de avaliação com teclado, leitores de tela, zoom, cores forçadas, toque e conectividade limitada? A evidência atual é de mecanismos no código e capturas estáticas de guias. Ela não certifica contraste de todos os pares, foco, reflow ou operação em dispositivo físico. Ver VF09–VF11 e VO01–VO03.
+Quais fluxos precisam primeiro de avaliação com teclado, leitores de tela, zoom, cores forçadas, toque e conectividade limitada? A investigação atual observou mecanismos no código e capturas estáticas dos guias; também recuperou um relato histórico de uso de Safari num iPhone 11. Esse relato pontual não certifica contraste de todos os pares, foco, reflow ou operação da revisão atual nos diferentes dispositivos. Ver VF09–VF11 e VO01–VO03.
 
 ## Para a futura adoção por humanos e agentes
 
@@ -56,7 +56,7 @@ Quanto trabalho permanece entre copiar o snippet e obter uma interface correta n
 
 ### Q12. Manutenção da fonte de verdade
 
-Quem mantém a correspondência entre receita, tokens, estados e implementação quando o aplicativo muda? O material atual não demonstra sincronização automática, e há contradições documentais. Governança, atualização e critérios de aceitação pertencem a uma decisão futura, apoiada pela rotina da equipe. Ver DC20–DC21 e fontes.
+Quem mantém a correspondência entre receita, tokens, estados e implementação quando o aplicativo muda? O material atual não demonstra sincronização automática, e há contradições documentais. Governança, atualização e critérios de aceitação pertencem a uma decisão futura, apoiada pela rotina da equipe. O relato complementar prevê provavelmente duas pessoas, divididas entre frontend e backend; isso ainda não é atribuição definitiva de manutenção. Ver DC20–DC21 e fontes.
 
 ### Q13. Adoção relatada e adoção medida
 
@@ -72,6 +72,18 @@ Existe uma revisão versionada que corresponda exatamente ao manifesto disponív
 
 Header, páginas legais, inscrição, renovação, documentos e operação de viagem ainda precisam de observação renderizada com dados sintéticos em ambiente autorizado. A preparação não foi feita nesta etapa para manter a consulta proporcional. As capturas dos guias não substituem a observação do produto. Ver observações visuais.
 
+Os relatos históricos incluem uma sessão em dispositivo físico, mas não comprovam cobertura visual desta revisão. Antes de planejar novas avaliações, convém mapear quais telas e estados já foram observados e em que versões. Ver [UT01–UT05](user-testing-evidence.md).
+
 ### Q16. Material demonstrativo e propostas futuras
 
 Quais protótipos antigos e propostas do catálogo ainda ajudam a compreender necessidades, e quais devem apenas permanecer como registro? Declarações automáticas não são prioridade atual nem funcionalidade comprovada. Aparência pronta não define uma entrega futura; qualquer inclusão depende de decisão de produto posterior. Ver PA05–PA07 e DC04–DC05.
+
+## Assuntos complementares para etapas posteriores
+
+### Q17. Privacidade e participação de menores
+
+O responsável relata uma provável revisão mais ampla de adequação à LGPD a discutir depois com João Pedro, considerando um público com adolescentes, possivelmente a partir de 14 anos. Que política de participação e quais responsabilidades precisarão ser definidas nessa etapa futura? Como essas definições poderão afetar comunicação, coleta de dados e fluxos de responsável? São questões de produto e revisão jurídica posterior, não uma política de idade aprovada ou um requisito de implementação deste rebranding. A existência dos avisos deliberados não é tratada como prova de conformidade. Ver [CR01–CR02](context-update.md).
+
+### Q18. Correspondência e cobertura dos testes existentes
+
+Os registros já foram [localizados e examinados](user-testing-evidence.md). Como as duas sessões do documento se relacionam com os relatos das issues 320 e 343? Que versões foram testadas e quais mudanças tiveram reteste? O documento declara conclusão nas sessões, enquanto um comentário descreve cadastro bloqueado; sem correspondência explícita, não se deve presumir que um substituiu o outro ou somar a amostra. Permanecem lacunas sobre públicos, estados, menores, acessibilidade e validade para a interface atual. Esses registros não avaliam a adoção dos guias de design.

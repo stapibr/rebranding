@@ -25,7 +25,7 @@ Links locais foram conferidos por existência do destino e, quando aplicável, d
 
 ## Escrita, arquivos e dados
 
-Os documentos foram salvos em UTF-8 sem BOM, com parágrafos em uma linha. A validação `markdownlint-cli2` foi executada na raiz, usando `.markdownlint-cli2.jsonc` e `--no-globs` com os arquivos Markdown da entrega. O resultado final foi de zero ocorrências nos 15 arquivos.
+Os documentos foram salvos em UTF-8 sem BOM, com parágrafos em uma linha. A validação `markdownlint-cli2` foi executada na raiz, usando `.markdownlint-cli2.jsonc` e `--no-globs` com os arquivos Markdown da entrega. O resultado da entrega inicial foi de zero ocorrências nos 15 arquivos. O complemento ampliou o conjunto para 17 arquivos Markdown e recebeu nova validação.
 
 A revisão de conteúdo e uma busca por padrões de CPF completo, chave privada, URL com credencial e tokens GitHub não encontraram ocorrências indevidas nos textos. Não houve leitura de arquivos de ambiente, banco, uploads ou documentos pessoais. As capturas arquivadas contêm exemplos fictícios dos guias. A busca por padrões complementa a revisão; não é uma certificação independente de segurança.
 
@@ -36,3 +36,9 @@ Três PNGs registram somente o estado inicial claro dos guias, em recortes e lar
 ## Versionamento
 
 A licença e o commit inicial do repositório de rebranding foram preservados. O trabalho foi organizado em duas intenções: documentação das investigações e consolidação com índices, questões e capturas. Somente o repositório de entrega recebe commits e push. Os hashes dos commits e a confirmação de publicação são informados no encerramento da investigação; não são incorporados como estado permanente dos relatórios sobre o produto.
+
+## Verificação do complemento de contexto e testes
+
+A consulta complementar de 12 de dezembro recuperou uma fonte omitida na investigação inicial: o documento de testes já ligado no README do aplicativo. Foram conferidos seus trechos na revisão `e45efd6e` e lidos o corpo e os comentários das issues 320, 343, 369, 382 e 467, sem alterações nesses recursos. A revisão distingue documento, resultado de sessão, orientação de tarefa, encaminhamento e mera existência de título de issue.
+
+Os relatos do responsável e as interpretações do Muse foram registrados separadamente. As formulações sobre ausência de pesquisa foram delimitadas: esta investigação não conduziu novas sessões, mas o projeto tem testes históricos documentados. Não houve nova auditoria de LGPD, inferência de política de idade, confirmação de equipe definitiva ou implementação. Fontes, hashes, links e Markdown foram reconferidos; os repositórios de origem permaneceram somente para leitura.

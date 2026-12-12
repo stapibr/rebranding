@@ -15,7 +15,9 @@ A investigação de 12 de dezembro de 2026 cobre produto e arquitetura relevante
 
 As fontes principais são o aplicativo em `e45efd6e`, o guia atual em `59ba018a` e uma cópia v0 identificada por SHA-256. Os cinco checkouts do aplicativo foram inspecionados e estavam equivalentes. Os repositórios de origem permaneceram para leitura; somente este repositório recebeu documentação e versionamento.
 
-Há [capturas estáticas dos dois guias](research/visual-observations.md), com adaptações e limites declarados. As conclusões sobre telas do aplicativo vêm de código; não houve execução do sistema, pesquisa com usuários, teste de acessibilidade ou validação de produção.
+Há [capturas estáticas dos dois guias](research/visual-observations.md), com adaptações e limites declarados. As conclusões da inspeção de telas do aplicativo vêm de código; esta investigação não executou o sistema nem conduziu novas sessões com usuários, testes de acessibilidade ou validação de produção. O [complemento de testes históricos](research/user-testing-evidence.md) recupera registros existentes que ficaram fora da leitura inicial.
+
+O [complemento de contexto](research/context-update.md) registra esclarecimentos posteriores do responsável: avisos acadêmicos deliberados, foco atual no rebranding visual, produto real como possibilidade e equipe futura provável. A revisão ampla de privacidade e menores permanece um assunto posterior, sem implementação autorizada.
 
 ## Como usar o material
 

@@ -38,6 +38,16 @@ O briefing de Lucas, fornecido nesta investigação, é a fonte para origem do p
 
 A baixa adoção das iniciativas pessoais e o custo de contexto relatado não são métricas extraídas de uso. A estrutura dos repositórios permite avaliar mecanismos que ajudam ou dificultam consulta; não permite medir sozinha a adesão da equipe.
 
+## Fontes complementares de 12 de dezembro de 2026
+
+A mensagem preparada pelo Muse e encaminhada por Lucas nesta conversa é a fonte dos relatos CR01–CR05 e das interpretações externas avaliadas no [complemento de contexto](context-update.md). Ela esclarece a intenção dos avisos acadêmicos, o foco visual atual, a possibilidade de produto futuro, a composição provável da equipe e a existência de testes. A conversa privada não foi transcrita integralmente. Intenções e previsões não são tratadas como fatos de implementação ou comprovação jurídica.
+
+O documento `stapi@e45efd6e: doc/testes-usuario/testes-usuario.md:1-66`, ligado no `README.md:54-62`, já existia na revisão inicial. Sua ausência nos relatórios iniciais foi uma lacuna da amostragem, não falta de acesso à fonte. O [levantamento UT](user-testing-evidence.md) descreve suas duas sessões registradas e limites.
+
+As consultas de leitura ao GitHub em 12 de dezembro de 2026 incluíram o corpo e os comentários das issues [320](https://github.com/PI-InfoWeb-CNAT/2026-STAPI/issues/320), [343](https://github.com/PI-InfoWeb-CNAT/2026-STAPI/issues/343), [369](https://github.com/PI-InfoWeb-CNAT/2026-STAPI/issues/369), [382](https://github.com/PI-InfoWeb-CNAT/2026-STAPI/issues/382) e [467](https://github.com/PI-InfoWeb-CNAT/2026-STAPI/issues/467). Os relatos principais são os comentários [6691236906](https://github.com/PI-InfoWeb-CNAT/2026-STAPI/issues/320#issuecomment-6691236906), publicado em 6 de novembro, e [6798865550](https://github.com/PI-InfoWeb-CNAT/2026-STAPI/issues/343#issuecomment-6798865550), publicado em 11 de novembro. Issues não têm a imutabilidade de uma revisão Git; os resultados descrevem o conteúdo consultado nessa data.
+
+A existência dos registros é verificável. Condições e resultados de cada sessão continuam sendo relatos documentados dos seus responsáveis, sem reexecução independente. Esta consulta não abrangeu formulários externos, respostas individuais ou gravações e não presume que todas as fontes descrevem participantes distintos ou a interface atual.
+
 ## Repositório de entrega
 
 - Remoto confirmado: [stapibr/rebranding](https://github.com/stapibr/rebranding).
