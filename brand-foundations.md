@@ -1,6 +1,6 @@
 # STAPI — Fundamentos da marca
 
-> **Estado:** versão consolidada v0.3 — 17 de dezembro de 2026. Fundamentos revisados e aprovados conceitualmente por Lucas, ainda sujeitos à revisão crítica externa. Não declara prontidão operacional, conformidade jurídica ou aprovação de soluções específicas de design.
+> **Estado:** versão 1.0 — 17 de dezembro de 2026. Fundamentos aprovados conceitualmente por Lucas e consolidados após revisão crítica independente da v0.3. Esta versão estabiliza a direção da marca, mas não declara prontidão operacional, conformidade jurídica nem aprovação de soluções específicas de design.
 
 ## 1. Finalidade deste documento
 
@@ -36,7 +36,7 @@ O primeiro nome adotado foi STEP — Sistema de Transporte Escolar Público. A i
 
 O nome STEP estabelecia uma associação com a palavra inglesa *step* (passo) e com a ideia de percorrer um caminho. Entretanto, sua natureza genérica dificultaria a diferenciação da marca, a escolha de domínios e a encontrabilidade em buscadores caso o projeto se tornasse um produto real. A possibilidade de continuidade após a disciplina motivou a discussão sobre um nome mais distintivo.
 
-Em **25/10/2026**, a mudança de nome e a aquisição de um domínio próprio foram discutidas na reunião registrada na **issue #322**. No mesmo dia, João Pedro abriu uma enquete no grupo de WhatsApp com as alternativas STEP, STEPU, STEUP, STAPI e “Outro”. A enquete admitia múltiplas seleções. Em **26/10/2026**, a equipe comunicou a escolha do nome **STAPI — Sistema de Transporte Acadêmico Público Integrado**: os quatro integrantes que participaram da votação assinalaram STAPI; o quinto não votou por estar satisfeito com qualquer alternativa. Houve, portanto, unanimidade **entre os votantes**, não cinco votos de cinco integrantes.
+Em **25/10/2026**, a mudança de nome e a aquisição de um domínio próprio foram discutidas na reunião registrada na **issue #322** (identificada na investigação como pertencente ao repositório histórico `PI-InfoWeb-CNAT/2026-STAPI`; endereço a confirmar antes de referenciar externamente). No mesmo dia, João Pedro abriu uma enquete no grupo de WhatsApp com as alternativas STEP, STEPU, STEUP, STAPI e “Outro”. A enquete admitia múltiplas seleções. Em **26/10/2026**, a equipe comunicou a escolha do nome **STAPI — Sistema de Transporte Acadêmico Público Integrado**: os quatro integrantes que participaram da votação assinalaram STAPI; o quinto não votou por estar satisfeito com qualquer alternativa. Houve, portanto, unanimidade **entre os votantes**, não cinco votos de cinco integrantes.
 
 Em **29/10/2026**, João Pedro iniciou o processo de registro do domínio próprio e tratou dos próximos passos de DNS e disponibilização do sistema. As mensagens daquele dia indicam que o pagamento ainda estava pendente naquele momento; a data exata de conclusão da aquisição não foi comprovada pelas capturas. A revisão **1.4** do documento de identidade visual, datada de **27/11/2026**, registra a inclusão da marca STAPI e de suas variantes por Lucas. Trata-se da data de atualização da documentação, não da decisão do nome.
 
@@ -176,7 +176,7 @@ O STAPI precisa de uma identidade que sobreviva ao crescimento sem exigir uma es
 
 ### Formulações editoriais e limites
 
-A redação de propósito, missão, visão, valores, posicionamento e síntese interna é uma consolidação editorial, aprovada conceitualmente por Lucas. A clareza e a previsibilidade como dimensões da experiência incorporam a interpretação do Muse e as discussões subsequentes. Não são slogans, textos públicos ou compromissos comerciais aprovados. A revisão crítica externa poderá apontar problemas fundamentados sem reabrir automaticamente as decisões já estabelecidas.
+A redação de propósito, missão, visão, valores, posicionamento e síntese interna é uma consolidação editorial, aprovada conceitualmente por Lucas. A clareza e a previsibilidade como dimensões da experiência também refletem as contribuições interpretativas documentadas no [complemento de contexto](research/context-update.md), discutidas posteriormente com Lucas. Não são slogans, textos públicos ou compromissos comerciais aprovados. A revisão crítica independente da v0.3 foi considerada na consolidação editorial desta v1.0, sem reabrir as decisões estabelecidas; ver [parecer consolidado](reviews/foundations-v0.3/consolidated.md).
 
 ### Base documental
 
@@ -185,9 +185,9 @@ Este documento utiliza os relatos de Lucas ao longo das conversas de planejament
 - `Projeto Integrador.pdf` (pitch original, 8 slides), especialmente slides 2–5 e 7.
 - `roteiro_do_PITCH.pdf` (2 páginas), especialmente introdução, solução, funcionalidades e fechamento.
 - `identidade-visual.old.zip`, contendo `identidade-visual/doc-id-visual.md` (revisão 1.3) e registros gráficos do processo original.
-- `doc-id-visual.new.md` (revisão 1.4), histórico, seções 1–5 e identificação das variantes atuais.
-- Ata de reunião da **issue #322** e capturas de conversa e enquete de **25, 26 e 29/10/2026**, enviadas por Lucas, para a cronologia da escolha do nome e do início do registro do domínio. Os registros de WhatsApp não precisam ser publicados no repositório.
+- `doc-id-visual.new.md` (arquivo recebido, revisão 1.4), histórico, seções 1–5 e identificação das variantes atuais. Há também uma cópia versionada em `stapibr/stapi`, no caminho `doc/identidade-visual/doc-id-visual.md`, e nove variantes SVG da marca atual em `doc/logo-projeto/`. A localização dessas fontes foi confirmada na revisão documental, mas isso não comprova igualdade de bytes com o anexo recebido.
+- Ata da **issue #322** (identificada na pesquisa como integrante de `PI-InfoWeb-CNAT/2026-STAPI`, endereço não verificado nesta consolidação) e capturas de conversa e enquete de **25, 26 e 29/10/2026**, enviadas por Lucas, para a cronologia da escolha do nome e do início do registro do domínio. Os registros de WhatsApp não precisam ser publicados no repositório.
 
-Lucas identificou historicamente as revisões da documentação de identidade visual pelos commits `550b4bd470c7886c28867e05b0def2953a58029fe` (anterior) e `eb0299889a73444c112330f5ef5762311fde765d` (posterior). Como houve reescrita de histórico com `git filter-repo`, esses identificadores **não devem ser tratados como necessariamente acessíveis no Git atual**; os documentos-fonte e sua comparação permanecem a referência para o conteúdo.
+Lucas informou os identificadores históricos `550b4bd470c7886c28867e05b0def2953a58029fe` (documentação anterior) e `eb0299889a73444c112330f5ef5762311fde765d` (posterior). **O primeiro contém 41 caracteres hexadecimais e não é um SHA-1 completo válido; sua grafia está pendente de confirmação, sem tentativa de correção por suposição.** O segundo possui 40 caracteres, mas sua acessibilidade atual não foi verificada. Como houve reescrita do histórico com `git filter-repo`, nem mesmo identificadores válidos devem ser presumidos acessíveis no Git atual. Os documentos-fonte e sua comparação permanecem as referências de conteúdo.
 
-Os documentos históricos fundamentam a concepção e a autoria, mas não comprovam a implementação atual, a prontidão jurídica ou resultados de uso. A estética do pitch não é uma referência de marca. Os SVGs atuais não foram incluídos nesse conjunto de fontes. Os nomes dos arquivos permitem localizar os originais fornecidos por Lucas; sua inclusão no repositório de trabalho deverá ser decidida separadamente.
+Os documentos históricos fundamentam a concepção e a autoria, mas não comprovam a implementação atual, a prontidão jurídica ou resultados de uso. A estética do pitch não é uma referência de marca. Os SVGs oficiais estão localizáveis no repositório do aplicativo, mas não foram anexados ao conjunto histórico recebido para esta redação nem analisados geometricamente aqui. Os nomes dos arquivos permitem localizar os originais fornecidos por Lucas; sua inclusão no repositório de rebranding deverá ser decidida separadamente.

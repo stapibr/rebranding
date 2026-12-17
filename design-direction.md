@@ -1,6 +1,6 @@
 # STAPI — Direção de design
 
-> **Estado:** versão consolidada v0.3 — 17 de dezembro de 2026. Direção criativa aprovada conceitualmente por Lucas, ainda sujeita à revisão crítica externa; não é uma especificação técnica final.
+> **Estado:** versão 1.0 — 17 de dezembro de 2026. Direção criativa aprovada conceitualmente por Lucas e consolidada após revisão crítica independente. Não é uma especificação técnica final nem aprova antecipadamente soluções visuais.
 
 ## 1. Objetivo e relação com a marca
 
@@ -10,9 +10,9 @@ O rebranding atual é uma consolidação visual, não uma substituição do nome
 
 ## 2. Por que evoluir a linguagem visual
 
-Durante o projeto integrador, a prioridade foi entregar um sistema funcional. O desenvolvimento das interfaces ocorreu com decisões distribuídas entre os integrantes, frequentemente com apoio de agentes de IA. Sem uma direção compartilhada suficientemente estruturada, soluções locais se acumularam e produziram diferenças na hierarquia, nos espaçamentos, nas composições e nos contratos de componentes.
+Durante o projeto integrador, a prioridade foi entregar um sistema funcional. Segundo Lucas, decisões de interface foram tomadas de maneira distribuída entre integrantes, frequentemente com apoio de agentes de IA e sem uma etapa coletiva suficiente de definição e aplicação de padrões. A investigação posterior identificou diferenças na hierarquia, nos espaçamentos, nas composições e nos contratos de componentes.
 
-O problema não é inerente ao Tailwind, ao Bootstrap ou à utilização de inteligência artificial. É a ausência de critérios de design que orientem as possibilidades oferecidas por essas ferramentas. Copiar interfaces existentes como referência pode perpetuar suas inconsistências; produzir novas composições sem um sistema comum pode criar outras.
+Uma interpretação plausível é que a direção pouco compartilhada, combinada com dificuldades de descoberta, aplicação, reutilização e manutenção das orientações já existentes, tenha contribuído para essas diferenças. A investigação documental não isolou suas causas nem mediu a adoção real. O problema não é inerente ao Tailwind, ao Bootstrap ou ao uso de inteligência artificial: criar critérios comuns pode ajudar, mas também é necessário investigar como torná-los fáceis de encontrar, aplicar e manter. Copiar interfaces existentes como referência pode perpetuar suas inconsistências; produzir novas composições sem um sistema comum pode criar outras.
 
 O objetivo é construir uma identidade sólida que torne as futuras interfaces reconhecivelmente parte do mesmo produto, independentemente de quem as implemente. A qualidade visual deve resultar tanto da beleza das peças quanto das relações entre elas e da previsibilidade de sua utilização.
 

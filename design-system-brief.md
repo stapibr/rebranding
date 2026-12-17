@@ -1,6 +1,6 @@
 # STAPI — Briefing de pesquisa e exploração do design system
 
-> **Estado:** versão consolidada v0.3 — 17 de dezembro de 2026. Briefing aprovado conceitualmente por Lucas, pendente de revisão crítica externa. Não é uma ordem de execução nem uma autorização de implementação.
+> **Estado:** versão 1.0 — 17 de dezembro de 2026. Briefing aprovado conceitualmente por Lucas e consolidado após revisão crítica independente. Não é uma ordem de execução nem uma autorização de implementação.
 
 ## 1. Objetivo
 
@@ -26,7 +26,7 @@ Antes de explorar soluções, leia os fundamentos da marca e a direção de desi
 | [Testes históricos](research/user-testing-evidence.md) | Evidências documentais de dificuldades relatadas por usuários. |
 | [Fontes](research/sources.md), [metodologia](research/methodology.md) e [índice de evidências](research/evidence-index.md) | Rastreabilidade, revisões e limites da investigação. |
 
-Considere também as fontes primárias descritas na seção final dos fundamentos da marca: `Projeto Integrador.pdf`, `roteiro_do_PITCH.pdf`, `identidade-visual.old.zip` e `doc-id-visual.new.md`, além da ata da issue #322 e dos registros privados fornecidos sobre a votação. O pitch é fonte conceitual e histórica, não visual; sua aparência veio de um template do Canva. A documentação original de identidade explica as intenções de Nicole e João Pedro, enquanto a revisão 1.4 identifica a marca atual e suas variantes. Solicite acesso aos originais somente se uma dúvida exigir consulta direta e eles não estiverem disponíveis. Não presuma que os documentos e assets estejam todos no repositório de trabalho; não publique capturas privadas sem autorização.
+Considere também as fontes primárias descritas na seção final dos fundamentos da marca: os anexos históricos `Projeto Integrador.pdf`, `roteiro_do_PITCH.pdf`, `identidade-visual.old.zip` e `doc-id-visual.new.md`, além da ata da issue #322 (repositório histórico indicado na investigação: `PI-InfoWeb-CNAT/2026-STAPI`; endereço a confirmar) e dos registros privados da votação. O pitch é fonte conceitual e histórica, não visual; sua aparência veio de um template do Canva. A revisão 1.4 da identidade está também localizada no repositório `stapibr/stapi`, em `doc/identidade-visual/doc-id-visual.md`; as nove variantes oficiais do logotipo estão em `doc/logo-projeto/`. Essas cópias atuais não foram confrontadas byte a byte com os anexos. Consulte os originais apenas quando pertinente e acessíveis, sem presumir que estejam no repositório de rebranding nem publicar capturas privadas sem autorização.
 
 A investigação de **12/12/2026** examinou o aplicativo no commit então identificado como `e45efd6e`, o STAPI Design atual em `59ba018a` e um snapshot v0 identificado por manifesto SHA-256. Houve observação estática dos guias, mas não execução ou renderização do aplicativo, novos testes com usuários ou auditoria completa de acessibilidade. Não é necessário repetir essa investigação geral. Reabra as fontes específicas quando precisar conferir uma evidência, esclarecer divergências ou analisar algo não coberto.
 
@@ -69,7 +69,7 @@ Este briefing destina-se à pesquisa externa e à exploração das fundações. 
 
 Não está autorizada a modificação de código, templates, estilos, scripts ou assets nos repositórios do aplicativo e das versões anteriores do STAPI Design; a instalação de dependências nesses repositórios; a alteração de bancos, dados, configurações e permissões; a realização de adequação à LGPD; a retirada de avisos acadêmicos; a implantação de funcionalidades; ou o redesign e a migração de telas existentes.
 
-Caso sejam usados os ambientes anteriormente indicados por Lucas, trate `~/code/stapi1` a `~/code/stapi5` (cópias locais, sem pressupor o mesmo commit ou remoto em todos), `~/code/stapi-design` e `~/code/stapi-design-v0` como fontes de consulta. Verifique branch, remoto, commit e modificações locais antes de qualquer comparação; `stapi5` trabalha com o fork pessoal. O repositório separado `stapibr/rebranding`, normalmente em `~/code/stapi-rebranding`, é o espaço documental de trabalho. A autorização anterior de Lucas para commits e pushes nesse repositório não se estende às fontes. Respeite os arquivos AGENTS.md, o estado existente e as autorizações da tarefa que efetivamente estiver sendo executada.
+Caso sejam usados os ambientes anteriormente indicados por Lucas, trate `~/code/stapi1` a `~/code/stapi5` (cópias locais, sem pressupor o mesmo commit ou remoto em todos), `~/code/stapi-design` e `~/code/stapi-design-v0` como fontes de consulta. Verifique branch, remoto, commit e modificações locais antes de qualquer comparação; `stapi5` trabalha com o fork pessoal. O repositório separado `stapibr/rebranding`, normalmente em `~/code/stapi-rebranding`, é o espaço documental de trabalho. A autorização concedida por Lucas para versionar e publicar nesse repositório deve ser interpretada dentro do escopo da tarefa efetivamente executada e nunca se estende às fontes. Respeite o estado existente, as instruções `AGENTS.md` onde houver e quaisquer restrições expressas no pedido em curso.
 
 Não exponha credenciais, dados pessoais, arquivos reais de passageiros ou informações desnecessárias dos participantes dos testes. Não apresente o produto como operacional ou juridicamente adequado. Não realize testes com usuários reais sem autorização e preparação apropriadas.
 
@@ -99,7 +99,7 @@ Investigue escalas de espaçamento, ritmo vertical, larguras, grids e relações
 
 ### 5.4 Geometria, superfícies, iconografia e movimento
 
-Proponha uma linguagem equilibrada de formas, raios, bordas e superfícies compatível com o logotipo preservado. Consulte as nove variantes vetoriais oficiais em `doc/logo-projeto/` e as regras de aplicação registradas na revisão 1.4, quando disponíveis. Não redesenhe o logotipo nem deduza sua geometria atual a partir dos rascunhos históricos do STEP. Avalie profundidade seletiva e alternativas de separação visual sem depender de sombras.
+Proponha uma linguagem equilibrada de formas, raios, bordas e superfícies compatível com o logotipo preservado. Quando a tarefa exigir o exame da marca, consulte as nove variantes vetoriais oficiais em `stapibr/stapi:doc/logo-projeto/` e as regras de aplicação da revisão 1.4 em `stapibr/stapi:doc/identidade-visual/doc-id-visual.md`, verificando a revisão acessível. Não redesenhe o logotipo nem deduza sua geometria atual a partir dos rascunhos históricos do STEP. Avalie profundidade seletiva e alternativas de separação visual sem depender de sombras.
 
 Compare opções iconográficas pela qualidade formal, cobertura de necessidades do domínio, consistência de pesos e tamanhos, legibilidade, licenciamento, desempenho e integração técnica. Investigue o tratamento de ícones ao lado de texto e em ações que dependem de rótulos acessíveis.
 
@@ -111,7 +111,7 @@ Parta do inventário existente e identifique quais peças gerais, componentes de
 
 Para as peças exploradas, descreva finalidade, anatomia, relações espaciais, variantes, estados, conteúdo, comportamento responsivo, acessibilidade, quando usar e quando não usar. Diferencie necessidade de design de regras de negócio e contratos reais do sistema. Não imponha a mesma composição a tarefas com densidades e funções diferentes.
 
-Use exemplos de domínio para avaliar a linguagem: paradas de ida e volta, inscrição e renovação, documentos guardados e requisitos, identificação por QR e confirmação de embarque, listas operacionais e análises administrativas. Os exemplos devem respeitar as distinções verificadas no código, não criar funcionalidades por conveniência do protótipo.
+Use exemplos de domínio para avaliar a linguagem: paradas de ida e volta, inscrição e renovação, documentos guardados e requisitos, identificação por QR e confirmação de embarque, listas operacionais e análises administrativas. Os exemplos devem respeitar as distinções verificadas no código, não criar funcionalidades por conveniência do protótipo. Quando um estudo envolver cabeçalho ou identificação institucional, considere a possível coexistência da identificação municipal com a marca STAPI, conforme os [fundamentos, seção 8](brand-foundations.md#8-identidade-nacional-unificada), sem pressupor white-label nem impor brasões ou marcas adicionais a toda amostra.
 
 ### 5.6 Voz e conteúdo
 
@@ -145,6 +145,8 @@ A arquitetura deve considerar uma equipe provavelmente pequena, o custo de sincr
 
 Considere que Lucas já leu e aprovou conceitualmente os três documentos-base. Faça uma verificação de coerência e levante apenas lacunas ou contradições materiais, sempre com indicação da seção e do impacto. Não reabra nome, logotipo ou identidade institucional sem nova decisão explícita do responsável. Priorize perguntas que não possam ser respondidas pelas fontes disponíveis. Prepare a distribuição de responsabilidades conforme a necessidade, sem exigir uma swarm de tamanho fixo.
 
+Registre como saída desta etapa um **recorte curto da primeira rodada**, com perguntas de pesquisa, situações e tarefas prioritárias, critérios de comparação e limites. Considere a prioridade histórica de passageiros e motoristas sem excluir contextos administrativos necessários. Submeta a Lucas escolhas de prioridade que alterem significativamente o foco do produto; não é necessário solucionar antecipadamente todas as questões em aberto.
+
 ### Etapa B — Pesquisa dirigida
 
 Explore as linhas relevantes em módulos, com cada agente ou sessão tendo uma pergunta específica. Use os relatórios existentes antes de examinar novamente o código. Forneça contexto compartilhado suficiente para manter coerência, mas não carregue documentos irrelevantes em cada tarefa.
@@ -155,6 +157,8 @@ A pesquisa pode ocorrer em paralelo quando as perguntas são independentes. Nas 
 
 Desenvolva alternativas suficientemente distintas para evidenciar trade-offs reais. Explique sua compatibilidade com os fundamentos, possíveis desvantagens, riscos, condições de uso e integração. Não produza variações arbitrárias apenas para atingir uma quantidade determinada.
 
+Antes de produzir as amostras, combine para cada comparação o conteúdo, as condições de uso e o suporte visual que permita observá-las sob condições equivalentes. Escolha esse suporte conforme a pergunta e os recursos autorizados, sem impor antecipadamente uma stack ou o formato definitivo do design system.
+
 Use amostras comparáveis com o mesmo conteúdo e condições. Quando apropriado, apresente uma composição simples, um formulário, uma listagem densa, um estado vazio, um alerta e situações de feedback como estudos isolados. Não reproduza nem substitua telas produtivas. A quantidade de amostras deve ser proporcional à dúvida investigada.
 
 ### Etapa D — Revisão cruzada entre modelos
@@ -163,13 +167,17 @@ Use modelos de diferentes famílias, como os da OpenAI e do Google, para questio
 
 A revisão não deve se transformar em dois rebrandings independentes posteriormente misturados. Registre divergências importantes, argumentos, evidências e razões para aceitar ou rejeitar contribuições. O responsável pelo produto conserva a decisão final.
 
-A metodologia é agnóstica quanto ao modelo. A utilização de modelos mais caros deve ser reservada às decisões em que a profundidade adicional justifique o custo. Não há obrigação de utilizar Astra na primeira etapa nem de criar agentes adicionais sem uma necessidade concreta.
+A metodologia é agnóstica quanto ao modelo. A utilização de modelos mais caros deve ser reservada às decisões em que a profundidade adicional justifique o custo. Não há obrigação de recorrer a um modelo específico nem de criar agentes adicionais sem uma necessidade concreta.
 
 ### Etapa E — Validação humana e refinamento
 
-Apresente propostas em unidades revisáveis, demonstrando suas relações e efeitos. Solicite avaliação de Lucas sobre identidade, expressividade e qualidade percebida; envolva João Pedro quando decisões de adoção, integração ou manutenção exigirem sua participação.
+Apresente propostas em unidades revisáveis, demonstrando suas relações e efeitos. Distinga as evidências de três atividades, quando pertinentes:
 
-Sempre que viável e autorizado, avalie compreensão e adoção com tarefas representativas. Por exemplo, localizar uma receita, montar um formulário, identificar sua variante correta ou distinguir estados de uma solicitação. Registre o que foi efetivamente observado, em vez de tratar a existência de documentação como prova de facilidade.
+- **Revisão autoral:** Lucas avalia identidade, expressividade e qualidade percebida; João Pedro participa quando decisões de adoção, integração ou manutenção exigirem seu envolvimento. Isso não comprova usabilidade para o público final.
+- **Ensaio de adoção:** uma pessoa ou um agente sem participação prévia na criação pode, quando viável, tentar localizar uma receita, selecionar uma variante ou montar um formulário. Registre o contexto e as dificuldades observadas; a existência de documentação não comprova facilidade de uso.
+- **Compreensão da interface:** avalie separadamente se passageiros e outros públicos compreendem rótulos, estados e próximos passos. Estudos com usuários reais dependem de autorização e preparação próprias, e não são obrigatórios em toda rodada.
+
+Identifique participantes, método e limites de cada avaliação. Não converta aprovação dos responsáveis nem um teste com amostra isolada em evidência de compreensão ou acessibilidade de todo o produto.
 
 ### Etapa F — Consolidação
 
