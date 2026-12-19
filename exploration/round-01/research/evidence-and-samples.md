@@ -39,7 +39,11 @@ Tarefa: distinguir as paradas de ida e volta e conferir o resumo antes do envio 
 - Resumo: “Confira antes de enviar”, seguido dos quatro pares completos de rótulo e valor. Ação de referência: “Enviar solicitação de inscrição”, apenas como próximo passo do fluxo existente, sem simular envio.
 - Pressão: substituir “Praça da Matriz” por “Praça Professora Maria da Conceição — acesso pela Rua São João” em todas as ocorrências; orientação passa a “Escolha as paradas de embarque e desembarque nos dois sentidos. Na volta, confira novamente onde você entra e onde sai do ônibus antes de enviar sua solicitação.”
 
-Não acrescentar sucesso ao resumo: revisão de escolhas não é inscrição aceita. A amostra se restringe ao trecho de paradas; documentos, elegibilidade e validação continuam fora do fragmento. Nenhum link de ajuda novo será inventado; se houver necessidade posterior, seu destino deverá ser conferido.
+Não acrescentar sucesso ao resumo: revisão de escolhas não é inscrição aceita. A amostra se restringe ao trecho de paradas; documentos, elegibilidade e validação continuam fora do fragmento. O “texto com link” previsto na Etapa A fica explicitamente adiado neste corpus: nenhum destino de ajuda foi verificado para esse fragmento. A distinção entre link editorial e ação não poderá ser considerada avaliada; sua inclusão posterior exige destino e conteúdo comuns às alternativas, sem inventar funcionalidade.
+
+Para a futura verificação operável de N13, o estado normal continua com as quatro escolhas acima. Acrescenta-se um estado inicial de ensaio, sem seleção, com o texto “Selecione uma parada”; ele não define validação ou regra nova do produto. O elenco sintético fixo será: embarque na ida e desembarque na volta — “Praça da Matriz” e “Escola Municipal”; desembarque na ida e embarque na volta — “Campus Central” e “Terminal Acadêmico”. Na pressão, a parada longa substitui “Praça da Matriz” também nas opções. Essas opções são conteúdo do fragmento, não uma alteração da rota real.
+
+Percurso comum de ensaio: conferir os quatro controles sem seleção; selecionar os valores normais; mudar o embarque na ida para “Escola Municipal”; conferir controle e resumo; restaurar “Praça da Matriz” (ou sua substituição longa na pressão). Não executar envio, validação de elegibilidade ou persistência. A apresentação integral do valor longo e a eventual limitação de controle nativo seguem o protocolo; reticências não podem ser presumidas em todo navegador sem observação.
 
 ### S2 — Motorista: consulta operacional com veículo parado
 

@@ -12,9 +12,17 @@ Começar pelo contraste que responde à síntese: composição mais editorial ve
 
 Manter conteúdo, geometria acessória e papéis cromáticos controlados no ensaio tipográfico. Para investigar divisor versus superfície, manter a tipografia e comparar apenas a separação do grupo pertinente. Não gerar uma matriz combinatória completa. Não transformar um tamanho, proporção matemática ou aparência de referência externa em premissa de vitória.
 
+### Controles propostos para o ensaio
+
+Para tornar a futura execução reproduzível, propõe-se Inter como família de controle da primeira passagem, em todas as alternativas e contextos; é controle experimental pela continuidade histórica, sem escolha da fonte final. A segunda passagem poderá substituir a família para investigar seus efeitos. Congelar versão, arquivos, pesos disponíveis e fallback no registro comum antes de produzir a primeira amostra; se não estiverem disponíveis, resolver o controle antes de comparar, sem substituição diferente em cada alternativa.
+
+O tratamento cromático de controle será base neutra para conteúdo, resumo e estados estáticos, com um mesmo acento para ação principal; a marca preserva sua aplicação oficial quando incluída. Antes da produção, registrar os pares exatos de texto/fundo, borda, seleção, ação e foco e conferir contraste. Sem esse registro comum, a comparação não começa. Esses controles não constituem paleta definitiva e não proíbem cor semântica posterior: A bordo e Desembarcado são estados reais, que precisam de distinção textual, sem serem confundidos com a ação de registrar embarque.
+
+Para S3, propõe-se 1024 CSS px como contraponto de largura maior, além dos mesmos 320 e 390 CSS px móveis. É condição de observação, não breakpoint do produto. A altura do viewport também será registrada e igual entre alternativas. Esses controles integram a proposta submetida à avaliação de Lucas; alterá-los posteriormente exige registro comum e condições equivalentes.
+
 ## Preparação antes de produzir amostras
 
-Lucas deverá autorizar a Etapa C e acordar o suporte e o alcance: representação estática permite avaliar composição; suporte responsivo permite observar reflow; HTML operável com dados sintéticos permite avaliar teclado, foco e semântica, sem conectar o aplicativo. Recomenda-se, quando autorizado, suporte responsivo isolado com semântica e controles suficientes para observar robustez. Isso não escolhe framework nem arquitetura do futuro sistema.
+Lucas deverá autorizar a Etapa C e acordar o suporte e o alcance: representação estática permite avaliar composição; suporte responsivo permite observar reflow; HTML operável com dados sintéticos permite avaliar teclado, foco e semântica, sem conectar o aplicativo. Recomenda-se, quando autorizado, suporte responsivo isolado com semântica e controles suficientes para observar robustez. Imagens estáticas servem somente à triagem visual ou a uma Etapa C explicitamente reduzida: não executam o protocolo completo de P4, incluindo ampliação real, reflow, sobrescritas, carregamento e operação assistiva. Essa redução deve ser acordada com Lucas, e os itens não avaliáveis permanecem pendentes. Isso não escolhe framework nem arquitetura do futuro sistema.
 
 Antes da execução, registrar ferramenta/renderizador, navegador e versão quando houver, sistema, viewport e altura, escala de texto, zoom, fontes e revisões dos arquivos, fallback, papéis de cor e cobertura possível. Definir como capturar resultados equivalentes e inspecionar dimensões em CSS px. Recursos estáticos não demonstram teclado, anúncio dinâmico ou árvore acessível: marcar essas verificações como não avaliadas, nunca como aprovadas.
 
@@ -28,14 +36,14 @@ Não será necessário iniciar o aplicativo para fragmentos isolados. Qualquer u
 | Estreito | 320 CSS px, inicialmente texto padrão. | Quebras, ausência de perda/rolagem bidimensional indevida e permanência de rótulos. |
 | Texto longo | Conteúdo de pressão de cada amostra em ambas as larguras. | Altura variável, nomes completos, estados ligados ao registro correto e ações sem corte. |
 | Texto ampliado | Aumento de texto a 200%, documentando método e viewport. | Ausência de perda de conteúdo/função; não confundir com zoom de página que também muda viewport efetivo. |
-| Reflow | Área equivalente a 320 CSS px de largura, por exemplo 1280 CSS px com zoom de página a 400%, em conteúdo de rolagem vertical. | Método, largura efetiva e exceções aplicáveis de WCAG 1.4.10; não exigir 400% adicional sobre 320 px como se fosse o critério. |
+| Reflow | Área equivalente a 320 CSS px de largura, por exemplo 1280 CSS px com zoom de página a 400%, em conteúdo de rolagem vertical. | Método e largura efetiva; S2/S3 devem permitir consulta sem rolagem horizontal a 320–390 CSS px, como objetivo desta rodada além da análise de exceções da WCAG 1.4.10; não exigir 400% adicional sobre 320 px como se fosse o critério. |
 | Espaçamento de texto | Sobrescrever simultaneamente entrelinha 1,5 vezes, espaço após parágrafo 2 vezes, letras 0,12 vezes e palavras 0,16 vezes o tamanho da fonte, conforme 1.4.12. | Sem corte, sobreposição ou perda; não são valores iniciais obrigatórios do design. |
 | Combinação de pressão | Nome/parada longos em largura estreita e texto ampliado, com configuração exata. | Falhas de associação e acesso que os testes isolados não revelaram; ensaio exploratório além de mínimos normativos. |
 | Fonte ausente/atrasada | Mesmo conteúdo com fallback e carregamento controlado. | Conteúdo legível durante espera, mudança de quebra e reposicionamento; não inferir operação offline do produto. |
 | Toque, teclado e foco | Se suporte permitir: percorrer todos os controles, foco/ativação e alvos. | Medidas, separação, ordem, visibilidade e ausência de ocultação; hover não substitui acesso móvel. |
-| Transferência de densidade | S3 no móvel e largura maior acordada, sem expandir tarefa administrativa. | Se comparação melhora e se papéis/relações permanecem reconhecíveis. |
+| Transferência de densidade | S3 no móvel e a 1024 CSS px, sem expandir tarefa administrativa. | Se comparação melhora e se papéis/relações permanecem reconhecíveis. |
 
-Os números são condições de teste propostas e referências normativas identificadas no [relatório de acessibilidade](semantics-and-accessibility.md), sem fixar tokens. Não representar telas pequenas apenas por miniaturas de desktop. Orientação de tela pode variar quando pertinente ao suporte; nenhuma restrição de orientação deve ser presumida necessária.
+Os números são condições de teste propostas e referências normativas identificadas no [relatório de acessibilidade](semantics-and-accessibility.md), sem fixar tokens. As tabelas Markdown de S2/S3 apenas organizam o corpus; não prescrevem tabela visual ou rolagem lateral. Nesta rodada, a exceção normativa para conteúdo bidimensional não será usada para aceitar rolagem horizontal nesses dois fragmentos móveis. Não representar telas pequenas apenas por miniaturas de desktop. Orientação de tela pode variar quando pertinente ao suporte; nenhuma restrição de orientação deve ser presumida necessária.
 
 ## Critérios e evidências
 
@@ -44,6 +52,8 @@ Os números são condições de teste propostas e referências normativas identi
 Para S1, o revisor deve localizar direção, função de cada parada, ajuda e resumo; a ação não pode parecer conclusão. Para S2, deve apontar pessoa, embarque, desembarque e estado sem trocar registros; registrar se uma quebra dificulta voltar ao alinhamento. Para S3, comparar tipo e situação sem depender de posição memorizada. Essas tarefas de revisão especializada não comprovam desempenho dos públicos nem justificam cronômetros de sucesso universal.
 
 Anotar o papel de cada texto e quais sinais o distinguem: posição, peso, proporção, espaço, alinhamento e redação. Verificar se a ajuda é legível, se metadados necessários não foram apagados visualmente e se títulos longos ocupam espaço desproporcional. Observar diacríticos, sequências numéricas e formas ambíguas no corpus tipográfico. Evitar reduzir corpo para compensar fonte larga; registrar o trade-off e comparar em condição equivalente.
+
+Em S1, eventual corte visual no valor de um seletor nativo fechado não recebe aprovação nem reprovação automática: verificar o navegador e o suporte real. Só admitir essa limitação no ensaio quando o valor selecionado completo estiver visível de forma persistente junto ao contexto da escolha (por exemplo, no resumo identificado por direção/função), todas as opções puderem ser consultadas integralmente para escolher e o nome/valor acessível permanecer correto. Não depender apenas de hover, tooltip ou abertura posterior para recuperar o valor atual. Se essas condições não forem demonstradas, registrar impedimento de acesso à informação e rever a apresentação. Isso não exige criar seletor customizado nem declara conformidade pela existência do resumo.
 
 ### Semântica, identidade e superfícies — P3/P4
 

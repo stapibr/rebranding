@@ -46,3 +46,7 @@ Também não demonstra compreensão por passageiros ou motoristas, conforto de t
 **R1 aceito e corrigido em uma rodada ordinária, em 18/12/2026.** O coordenador consultou a fonte específica e acrescentou N13 à matriz de semântica/acessibilidade: nome, papel, valor/estado, possibilidade de definição programática e disponibilidade de alterações, com método antes/depois da seleção. O protocolo passou a referenciar essa verificação nos controles efetivamente representados, sem prescrever ARIA ou componente customizado.
 
 A correção mantém a distinção entre suporte estático e operável e não executa o ensaio. O relatório original do revisor foi preservado acima; a alteração foi conferida documentalmente pelo coordenador, sem alegar novo aceite do revisor ou iniciar segunda rodada. Não restou objeção material sem resposta. A indisponibilidade da família Google e os limites de validação empírica permanecem registrados, sem impedir o encerramento documental.
+
+## Nota posterior do coordenador
+
+Após nova tentativa expressamente solicitada por Lucas, a revisão complementar por Gemini foi concluída. O parecer acima e seus limites históricos permanecem preservados; o resultado e as respostas constam em [revisão complementar Gemini](gemini-review.md). A indisponibilidade registrada acima descreve a primeira tentativa, não o estado final da revisão entre famílias.
